@@ -21,7 +21,6 @@ Analisis data penjualan retail online untuk mengidentifikasi tren penjualan, per
 3. **Exploratory Data Analysis (EDA)** — Menganalisis tren revenue, transaksi, performa produk, negara, Credit Note, dan pelanggan menggunakan PivotTable.
 4. **Data Visualization** — Menyajikan hasil analisis melalui dashboard dan visualisasi data.
 
-
 ## Business Questions
 - Bagaimana tren revenue dan transaksi dari waktu ke waktu?
 - Negara mana yang menghasilkan revenue tertinggi?
@@ -35,6 +34,9 @@ Analisis data penjualan retail online untuk mengidentifikasi tren penjualan, per
 - **REGENCY CAKESTAND 3 TIER** memiliki revenue tertinggi.
 - **POPCORN HOLDER** memiliki quantity penjualan tertinggi.
 - Revenue tertinggi tidak selalu berasal dari produk dengan quantity tertinggi.
+
+## Dashboard Preview
+![Online Retail Dashboard](Dashboard.png)
 
 ## Workbook Structure
 | Sheet | Deskripsi |
