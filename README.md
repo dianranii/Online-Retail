@@ -36,7 +36,7 @@ Analisis data penjualan retail online untuk mengidentifikasi tren penjualan, per
 - Revenue tertinggi tidak selalu berasal dari produk dengan quantity tertinggi.
 
 ## Dashboard Preview
-![Online Retail Dashboard](Dashboard.png)
+![Online Retail Dashboard](Dashboard.jpg)
 
 ## Workbook Structure
 | Sheet | Deskripsi |
